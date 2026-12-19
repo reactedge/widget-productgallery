@@ -1,22 +1,22 @@
 {
   "id": "productgallery",
   "widget": "productgallery",
-  "description": "Displays Magento product media using configurable gallery presentation modes.",
-  "exampleContract": {
-    "data": {
-      "images": [],
-      "settings": {
-        "mode": "tile",
-        "maxColumns": 2
-      }
-    },
-    "integration": {
-      "requires": [
-        "magentoGraphql"
-      ]
-    }
-  },
-  "contractFile": "default.json",
+  "description": "Display product images in a configurable gallery or tiled layout with image enlargement, thumbnail navigation and support for configurable product selections.",
+  "useCases": [
+    "Display the product images supplied by the host website in their original order.",
+    "Display a single product image without gallery navigation when only one image is available.",
+    "Display a main product image and selectable thumbnails when the gallery mode is configured.",
+    "Allow visitors to select a thumbnail to display its corresponding product image.",
+    "Indicate which thumbnail corresponds to the currently displayed product image.",
+    "Display product images in a tiled layout when the tile mode is configured.",
+    "Allow integrators to configure a maximum of one or two columns in tiled mode.",
+    "Allow visitors to enlarge a product image by selecting it.",
+    "Allow visitors to navigate to the next product image while viewing enlarged images.",
+    "Allow visitors to navigate to the previous product image while viewing enlarged images.",
+    "Allow visitors to close the enlarged image and return to the configured gallery layout.",
+    "Update the gallery with the corresponding product image when visitors select a configurable product attribute.",
+    "Preserve the existing product images when displaying an image associated with a configurable product selection."
+  ],
   "signals": {
     "consumes": [
       "product_attribute_changed"
