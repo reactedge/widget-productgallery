@@ -22,3 +22,4 @@ const bootstrap = JSON.parse(readFileSync("public/data.json", "utf8"));
 const html = renderToStaticMarkup(createElement(WidgetComponent, { contract, runtime, bootstrap }));
 assert.ok(html.includes(`reactedge-${id}`));
 assert.ok(html.includes("wj12-blue_main_1.jpg"));
+assert.doesNotMatch(html, /data-reactedge-ssr/);

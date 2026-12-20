@@ -4,7 +4,7 @@ import { WidgetView } from "../view/WidgetView.tsx";
 
 export function WidgetComponent(props: PreviewProps) {
     return (
-        <div data-reactedge-ssr className={`reactedge-${WIDGET_ID}`}>
+        <div className={`reactedge-${WIDGET_ID}`}>
             <WidgetView {...props} />
         </div>
     );

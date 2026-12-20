@@ -14,7 +14,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "reactedge-image-zoom": "file:../../packages/image-zoom",
+    "reactedge-image-zoom": "https://codeload.github.com/reactedge/image-zoom/tar.gz/0baf5ae8931fd6d33725316fd2a38120142154e5",
     "zod": "^4.4.3"
   },
   "devDependencies": {
