@@ -14,7 +14,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "reactedge-image-zoom": "1.0.0",
+    "reactedge-image-zoom": "file:../../packages/image-zoom",
     "zod": "^4.4.3"
   },
   "devDependencies": {
