@@ -4,6 +4,8 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
+    "build:package": "node ../../packages/widget-build/shared-resources/widget-preset/packageWidget.mjs",
+    "test:package": "npm run build:package && node scripts/test-package.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:ssr": "vite build -c vite.npm.config.ts",
@@ -12,7 +14,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "reactedge-image-zoom": "1.0.0",
+    "reactedge-image-zoom": "https://codeload.github.com/reactedge/image-zoom/tar.gz/0baf5ae8931fd6d33725316fd2a38120142154e5",
     "zod": "^4.4.3"
   },
   "devDependencies": {
