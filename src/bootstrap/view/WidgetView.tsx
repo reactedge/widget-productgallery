@@ -1,9 +1,9 @@
 import type { CSSProperties } from "react";
 import type { PreviewProps } from "../../../api/types/ssr.js";
-import { readWidgetConfig } from "../config/Config.ts";
+import { readPreviewConfig } from "../config/Config.ts";
 
-export function WidgetView({ contract, bootstrap, runtime }: PreviewProps) {
-    const { tiles, settings } = readWidgetConfig(contract, bootstrap, runtime);
+export function WidgetView({ contract }: PreviewProps) {
+    const { data: { images: tiles }, settings } = readPreviewConfig(contract);
     const first = tiles[0];
     if (!first) return null;
 
