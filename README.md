@@ -70,6 +70,21 @@ opens the zoom view with previous/next navigation.
 For products containing only one image, the image is rendered directly
 rather than presenting unnecessary gallery controls.
 
+## Preview configuration
+
+Pass the public contract to `renderHtml(contract)` or the npm preview
+`<WidgetComponent contract={contract} />`. Both render `data.images` using
+the contract settings. Legacy runtime and bootstrap arguments are ignored.
+Replace the sample images in `public/default.json` with the product images
+you want to preview. An empty array renders no images.
+
+Browser mounts validate the contract and use the host bootstrap images for
+the current product. They still require the Magento GraphQL endpoint, store
+code and SKU.
+
+Run the preview and browser configuration tests from the widget folder with
+`TSX_TSCONFIG_PATH=tsconfig.app.json node --import tsx tests/config.test.ts`.
+
 ## Local Development
 
 For all the commands below, we assume we are in the widget folder

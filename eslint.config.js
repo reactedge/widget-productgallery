@@ -7,6 +7,7 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
   globalIgnores(['dist']),
+  { files: ['**/*.{js,mjs,ts,tsx}'], rules: { 'max-lines-per-function': ['warn', 250] } },
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
